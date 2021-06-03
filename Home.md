@@ -1,1 +1,1 @@
-Welcome to the react-dnd wiki! BY: MOHAMMED ISRAIL
+Welcome to the react-dnd wiki!
